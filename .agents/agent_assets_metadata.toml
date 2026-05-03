@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "acatIbeLdnCsVVSHH_gFN"
+uri = "file://spring-boot-user-profile.tar.gz"
+type = "unspecified"
+title = "Projeto Spring Boot — user-profile"
